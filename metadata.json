@@ -1,0 +1,7 @@
+{
+  "name": "Iaid AI Assistant",
+  "description": "A simple AI-powered personal assistant that organizes daily tasks into a to-do list and smart schedule, provides suggestions for healthy habits and free time, and tracks your weekly progress with graphs and achievement photos.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
